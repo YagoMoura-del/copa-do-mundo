@@ -1,0 +1,66 @@
+.contatoContainer {
+    max-width: 620px;
+    margin: 0 auto;
+    padding: 80px 20px 40px;
+}
+
+.contatoContainer h2 {
+    font-size: clamp(2rem, 3.3vw, 2.7rem);
+    color: #111827;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: #ffffff;
+    padding: 32px;
+    border-radius: 28px;
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.08);
+}
+
+.form input,
+.form textarea {
+    width: 100%;
+    padding: 16px 18px;
+    border-radius: 16px;
+    border: 1px solid #d6d3d1;
+    background: #fbfbfb;
+    color: #1a1a1a;
+    transition:
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.form input:focus,
+.form textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(212, 175, 55, 0.14);
+}
+
+.form textarea {
+    min-height: 160px;
+    resize: vertical;
+}
+
+.form button {
+    width: 100%;
+    padding: 16px 20px;
+    border: none;
+    border-radius: 18px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    color: #fff;
+    font-weight: 700;
+    transition:
+        filter 0.25s ease,
+        transform 0.25s ease;
+}
+
+.form button:hover {
+    filter: brightness(1.02);
+    transform: translateY(-1px);
+}
